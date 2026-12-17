@@ -45,6 +45,6 @@ public_repos : 16
  
 ## Escale 7 — Git
 Q9 :
-Le dépôt contient 3 commits.
+Le dépôt contient 4 commits.
 
 Une entreprise versionne ses scripts afin de conserver un historique des modifications, de faciliter le travail en équipe, de retrouver l'origine d'une erreur et de pouvoir revenir à une version précédente si nécessaire.
